@@ -1,0 +1,10 @@
+# Extracted source is a local worktree; upstream patches can be submitted separately.
+sixm-source/
+garage-check
+replica-check
+*.exe
+*.dll
+*.pdb
+*.asi
+.env
+.env.*
