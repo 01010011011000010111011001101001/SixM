@@ -1,6 +1,6 @@
-####NOT WORKING ON THIS ANYMORE
+# NOT WORKING ON THIS ANYMORE
 
-# SixM Alpha
+ SixM Alpha
 
 SixM is an experimental GTA VI FreeWorld roleplay project. The Windows client joins a relay, boots into FreeWorld and opens the RP character and spawn flow. The Go server coordinates rooms and stores RP profiles. SixM does not load FiveM resources unchanged.
 
